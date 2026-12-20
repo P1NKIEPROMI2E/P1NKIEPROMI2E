@@ -7,7 +7,7 @@
 <br>
 
 <a href="https://hits.sh/github.com/AdiosT0reador/">
-  <img src="https://hits.sh/github.com/AdiosT0reador.svg?label=tadaa!!%20%E2%99%A1&extraCount=100&color=CEF4E5&labelColor=42837B"/>
+  <img src="https://hits.sh/github.com/AdiosT0reador.svg?label=bunnies%20%E2%99%A1&extraCount=100&color=BABCBE&labelColor=364B9B"/>
 </a>
 
 
@@ -22,12 +22,13 @@
 
 <details>
 <summary>
-  <img src="https://github.com/user-attachments/assets/47c8e335-262d-45eb-bd5d-62b470c09a80" width="50">
+  <img src="https://github.com/user-attachments/assets/0f184e6a-8d27-4f16-8395-8ef74611dd14" width="50">
 </summary>
 
-ppl i really love !! ♡
+awards as @AdiosT0reador
 
- <a href="https://github.com/sweetdovey"> lumina ♡ </a> , <a href="https://github.com/skephaloyaoi"> Smiley   </a> , <a href="https://github.com/N0VALIT3">soren  </a> , <a href="https://github.com/hatredcreation"> liam  </a> , <a href="https://github.com/villagerslord"> markos  </a> , <a href="https://github.com/SweetSlingshot"> kaww  </a> , <a href="https://github.com/null-leader"> null  </a> , <a href="https://github.com/landorable"> piastri </a> , <a href="https://github.com/Darkheartzzz"> zadex  </a> ++ more
+ <a href="https://github.com/music-town"> music-town </a> , <a href="https://github.com/pt-of-forsaken"> pt-of-forsaken   </a> , <a href="https://github.com/pt-friendships"> pt-friendships tyy fam  </a> , <a href="https://github.com/pt-everypony"> pt-everypony  </a> , <a href="https://github.com/pt-hall-of-fans"> pt-hall-of-fans  </a> , <a href="https://github.com/pt-ship-nominations"> pt-ship-nominations  </a> , <a href="https://github.com/pt-rewards"> pt-rewards  </a> , <a href="https://github.com/pony-town-nominations"> pt-nominations </a> , <a href="https://github.com/Bunny-town"> bunny town  </a> , <a href="https://github.com/PonyTown-collective"> pt-collective
+
 
 
 
