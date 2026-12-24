@@ -7,7 +7,7 @@
 <br>
 
 <a href="https://hits.sh/github.com/AdiosT0reador/">
-  <img src="https://hits.sh/github.com/AdiosT0reador.svg?label=bunnies%20%E2%99%A1&extraCount=100&color=BABCBE&labelColor=364B9B"/>
+  <img src="https://hits.sh/github.com/AdiosT0reador.svg?label=dogs%20%E2%99%A1&extraCount=100&color=BABCBE&labelColor=364B9B"/>
 </a>
 
 
@@ -20,10 +20,6 @@
 
 <div align="center">
 
-<details>
-<summary>
-  <img src="https://github.com/user-attachments/assets/0f184e6a-8d27-4f16-8395-8ef74611dd14" width="50">
-</summary>
 
 awards as @AdiosT0reador
 
@@ -36,6 +32,7 @@ awards as @AdiosT0reador
 
 
 
+SIN DECO NI NADA PQ TENGO FLOJERA BUENO 
 
 
 
