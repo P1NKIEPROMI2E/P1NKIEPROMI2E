@@ -7,7 +7,7 @@
 <br>
 
 <a href="https://hits.sh/github.com/AdiosT0reador/">
-  <img src="https://hits.sh/github.com/AdiosT0reador.svg?label=dogs%20%E2%99%A1&extraCount=100&color=BABCBE&labelColor=364B9B"/>
+  <img src="https://hits.sh/github.com/AdiosT0reador.svg?label=%20%E2%99%A1&extraCount=100&color=BABCBE&labelColor=000"/>
 </a>
 
 
@@ -28,11 +28,13 @@ awards as @AdiosT0reador
  <br>
 
  
- <a href="https://github.com/SPECTERS-PUPPETS"> specters puppets w my dave @prwttyseal
+ <a href="https://github.com/SPECTERS-PUPPETS"> specters puppets w my dave @prwttyseal ,  <a href="https://github.com/pt-pokemon"> pt-pokemon
 
 
 
-SIN DECO NI NADA PQ TENGO FLOJERA BUENO 
+
+<img width="646" height="384" alt="image" src="https://github.com/user-attachments/assets/16edbb28-e71a-4de4-86a1-24f7094210ac" />
+
 
 
 
