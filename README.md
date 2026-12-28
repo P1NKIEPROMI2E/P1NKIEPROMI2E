@@ -28,7 +28,7 @@ awards as @AdiosT0reador
  <br>
 
  
- <a href="https://github.com/SPECTERS-PUPPETS"> specters puppets w my dave @prwttyseal ,  <a href="https://github.com/pt-pokemon"> pt-pokemon
+ <a href="https://github.com/SPECTERS-PUPPETS"> specters puppets w my dave @prwttyseal </a> ,  <a href="https://github.com/pt-pokemon"> pt-pokemon
 
 
 
