@@ -30,6 +30,19 @@ awards as @AdiosT0reador: <a href="https://github.com/music-town"> music-town </
 
 
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&size=15&duration=1&pause=999999&color=070141&center=false&vCenter=true&width=50&lines=yuri" />
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&size=15&duration=1&pause=999999&color=241155&center=false&vCenter=true&width=50&lines=or" />
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&size=15&duration=1&pause=999999&color=11d1A9&center=false&vCenter=true&width=50&lines=dioda" />
+</p>
+
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&size=15&duration=1&pause=999999&color=11D1A9&center=false&vCenter=true&width=50&lines=she" />
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&size=15&duration=1&pause=999999&color=89E3A4&center=false&vCenter=true&width=50&lines=." />
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&size=15&duration=1&pause=999999&color=E5F0A0&center=false&vCenter=true&width=50&lines=any" />
+</p>
+
 
 
 this stills on wip! maybe ill finish this later
