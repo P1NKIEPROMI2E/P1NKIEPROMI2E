@@ -53,5 +53,8 @@ as @AdiosT0reador: <a href="https://github.com/music-town"> music-town </a> . <a
 
 </div>
 
+<p align="center"
 
-stills on wip! im tired
+</a>  <a href="https://justze.atabook.org/">
+  <img src="https://i.ibb.co/PZnT7pKm/brougotme-1.png" width="500">
+
