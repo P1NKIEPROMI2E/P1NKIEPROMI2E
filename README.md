@@ -47,7 +47,7 @@
   <img src="https://i.ibb.co/yFrPfykY/image-c2ea-gradientmap-pro.png" width="60">
 </summary>
 
-as @AdiosT0reador: <a href="https://github.com/music-town"> music-town </a> . <a href="https://github.com/pt-of-forsaken"> pt-of-forsaken   </a> , <a href="https://github.com/pt-friendships"> pt-friendships tyy fam  </a> , <a href="https://github.com/pt-everypony"> pt-everypony  </a> , <a href="https://github.com/pt-hall-of-fans"> pt-hall-of-fans  </a> , <a href="https://github.com/pt-ship-nominations"> pt-ship-nominations  </a> ,<a href="https://github.com/pony-town-nominations"> pt-nominations </a> , <a href="https://github.com/Bunny-town"> bunny town  </a> , <a href="https://github.com/PonyTown-collective"> pt-collective </a> . <a href="https://github.com/SPECTERS-PUPPETS"> specters puppets  </a> ,  <a href="https://github.com/pt-pokemon"> pt-pokemon
+as @AdiosT0reador: <a href="https://github.com/music-town"> music-town </a> . <a href="https://github.com/pt-of-forsaken"> pt-of-forsaken   </a> , <a href="https://github.com/pt-friendships"> pt-friendships tyy fam  </a> , <a href="https://github.com/pt-everypony"> pt-everypony  </a> , <a href="https://github.com/pt-hall-of-fans"> pt-hall-of-fans  </a> , <a href="https://github.com/pt-ship-nominations"> pt-ship-nominations  </a> ,<a href="https://github.com/pony-town-nominations"> pt-nominations </a> , <a href="https://github.com/Bunny-town"> bunny town  </a> , <a href="https://github.com/PonyTown-collective"> pt-collective </a> . <a href="https://github.com/SPECTERS-PUPPETS"> specters puppets  </a> ,  <a href="https://github.com/pt-pokemon"> pt-pokemon </a> , <a href="https://github.com/PT-LIMINAL-TITLES"> pt-liminal-titles
 
 </details>
 
